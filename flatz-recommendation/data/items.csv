@@ -1,0 +1,6 @@
+item_id,title,content,content_type,creator_id,community_id,tags,quality_score,popularity_score,is_active
+i1,"Top 10 Running Tips","Learn how to run better",article,cr1,c1,"{sports,fitness}",0.9,10,true
+i2,"AI in 2025","Future of artificial intelligence",article,cr2,c1,"{tech,ai}",0.8,8,true
+i3,"Best Pizza Places","Discover amazing pizzas",article,cr3,c2,"{food,restaurants}",0.95,5,true
+i4,"Morning Yoga Routine","Daily yoga exercises",video,cr4,c2,"{fitness,health}",0.85,6,true
+i5,"Summer Fashion Trends","Latest fashion tips",article,cr5,c3,"{fashion,style}",0.92,12,true

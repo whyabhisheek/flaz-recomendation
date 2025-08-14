@@ -1,0 +1,32 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="fastapi" />
+          <option value="uvicorn" />
+          <option value="asyncpg" />
+          <option value="psycopg2-binary" />
+          <option value="scikit-learn" />
+          <option value="numpy" />
+          <option value="pandas" />
+          <option value="scipy" />
+          <option value="faker" />
+          <option value="pydantic" />
+          <option value="python-multipart" />
+          <option value="python-jose" />
+          <option value="passlib" />
+          <option value="python-dotenv" />
+          <option value="joblib" />
+          <option value="pytest" />
+          <option value="pytest-asyncio" />
+          <option value="httpx" />
+          <option value="black" />
+          <option value="flake8" />
+          <option value="isort" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>

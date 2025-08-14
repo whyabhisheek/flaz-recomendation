@@ -1,0 +1,6 @@
+user_id,username,community_id,block_id,preferences,is_active
+u1,Alice,c1,b1,"{'interests': ['sports','music']}",true
+u2,Bob,c1,b1,"{'interests': ['tech','movies']}",true
+u3,Charlie,c2,b2,"{'interests': ['food','travel']}",true
+u4,David,c2,b3,"{'interests': ['fitness','books']}",true
+u5,Eve,c3,b4,"{'interests': ['fashion','art']}",true
